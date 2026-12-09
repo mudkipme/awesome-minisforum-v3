@@ -41,6 +41,20 @@ Extract [V3Adj.zip](https://github.com/mudkipme/awesome-minisforum-v3/blob/main/
 > [!WARNING]
 > You need to set the BIOS profile to 54W to be able to increase the current limits!
 
+### V3PowerMode: lightweight replacement for Minisforum Space
+
+[V3PowerMode](https://github.com/atrapet/V3PowerMode) is a ~20 KB tray app that switches the thermal mode (Silent / Balanced / Performance) with the same EC command as Minisforum Space. Recent Windows 11 updates broke Minisforum Space by blocking its WinRing0 driver.
+
+- Verified switching, with fan RPM shown in the menu
+- The mode is re-applied at startup and after sleep
+- Optional automatic AC/battery modes
+- Command line: `V3PowerMode.exe silent|balanced|performance|status`
+
+To install, download the zip from the [latest release](https://github.com/atrapet/V3PowerMode/releases/latest) and run `Install.cmd`. Minisforum Space must be installed, because the installer uses its signed driver.
+
+> [!WARNING]
+> WinRing0 only loads if *Memory integrity* and the *Microsoft Vulnerable Driver Blocklist* are turned off in Windows Security. This lowers system security; see the project's README.
+
 ### CRU profile to expand VRR range down to 36Hz
 
 [CRU V3 Profile.zip](https://github.com/mudkipme/awesome-minisforum-v3/blob/main/scripts/Cru%20V3%20Profile.zip) is [Custom Resolution Utility](https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU) By ToastyX and a profile made for the V3 Tablet that extends the VRR range.
